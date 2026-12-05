@@ -26,7 +26,7 @@ The top 10 of 4,338 identified customers brought 17.26% of gross sales from iden
 
 ## Dashboard
 
-![Dashboard](dashboard.png)
+![Dashboard](Screenshot_20261205-170724.png)
 
 ## Limits
 
