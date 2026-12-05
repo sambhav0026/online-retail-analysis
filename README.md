@@ -39,4 +39,4 @@ The top 10 of 4,338 identified customers brought 17.26% of gross sales from iden
 ## Files
 
 - `queries.sql`: SQL used for cleaning and analysis
-- `dashboard.png`: Power BI dashboard screenshot
+- `Screenshot_20261205-170724.png`: Power BI dashboard screenshot
